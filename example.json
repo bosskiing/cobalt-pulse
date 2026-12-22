@@ -1,0 +1,76 @@
+{
+  "duration": 210,
+  "video": "",
+  "audio": "",
+  "alpha": false,
+  "matte": "",
+  "footer": "",
+  "music": "_set/pulse.wav",
+  "gain": 0.65,
+  "heads": [
+    [0, 2, "01  /  MULAI", "COBALT PULSE", "", ""],
+    [5, 7, "03  /  SELESAI", "SIAP TAYANG", "", ""]
+  ],
+  "guides": [
+    {
+      "start": 2,
+      "end": 5,
+      "label": "02  /  SUSUN KLIP",
+      "image": "_set/list.svg",
+      "width": 600,
+      "rows": [
+        {
+          "frame": 65,
+          "y": 226,
+          "height": 126
+        },
+        {
+          "frame": 92,
+          "y": 374,
+          "height": 126
+        },
+        {
+          "frame": 120,
+          "y": 522,
+          "height": 126
+        }
+      ]
+    }
+  ],
+  "captions": [
+    [
+      [0, "Mulai"],
+      [14, "dari"],
+      [27, "sini"]
+    ],
+    [
+      [60, "Pilih"],
+      [69, "pembuka"]
+    ],
+    [
+      [92, "Susun"],
+      [104, "isi"]
+    ],
+    [
+      [120, "Tutup"],
+      [133, "dengan"],
+      [141, "aksi"]
+    ],
+    [
+      [150, "Putar"],
+      [168, "hasilnya"]
+    ],
+    [
+      [183, "Lalu"],
+      [194, "bagikan"]
+    ]
+  ],
+  "cta": {
+    "start": 153,
+    "text": "Putar video",
+    "click": 183,
+    "after": "Sedang diputar"
+  },
+  "snaps": [27, 65, 92, 120, 183],
+  "chimes": [150, 183]
+}
